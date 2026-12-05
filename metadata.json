@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia NetSim NOC",
+  "description": "Enterprise IT & OT Infrastructure Simulator for multi-site industrial operations, data centers, network topology, VPNs, Active Directory, DNS/DHCP, web hosting, firewalls, and real-time fault propagation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

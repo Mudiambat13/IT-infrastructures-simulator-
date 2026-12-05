@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Couche 2 : Commutation L2/L3, Routage et Postes Clients">
+  <rect width="960" height="440" fill="#0B1120" rx="10" />
+  <text x="36" y="40" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Couche 2 · Commutation L2/L3, Routage &amp; Accès Endpoints</text>
+  <text x="36" y="60" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">Hiérarchie Campus/DC avec inspection par port (adminUp, STP, LACP, PoE, MAC) et tables de routage OSPF / Static</text>
+
+  <!-- Tier 1: Perimeter & WAN Edge -->
+  <rect x="180" y="88" width="230" height="64" rx="6" fill="#111827" stroke="#F43F5E" stroke-width="1.5" />
+  <text x="295" y="112" text-anchor="middle" fill="#FB7185" font-family="monospace" font-size="11" font-weight="700">FIREWALL PÉRIMÈTRE</text>
+  <text x="295" y="130" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="12" font-weight="600">JNB-FW-PERIMETER-01</text>
+  <text x="295" y="144" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">NAT · DMZ · ACL Zones</text>
+
+  <rect x="550" y="88" width="230" height="64" rx="6" fill="#111827" stroke="#38BDF8" stroke-width="1.5" />
+  <text x="665" y="112" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="700">ROUTEUR WAN EDGE</text>
+  <text x="665" y="130" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="12" font-weight="600">JNB-WAN-RTR-01 (OSPF)</text>
+  <text x="665" y="144" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">11 Routes · Tu101..Tu109</text>
+
+  <!-- Tier 2: Core Switch -->
+  <rect x="330" y="188" width="300" height="66" rx="6" fill="#111827" stroke="#F59E0B" stroke-width="2" />
+  <text x="480" y="212" text-anchor="middle" fill="#FBBF24" font-family="monospace" font-size="11" font-weight="700">CORE SWITCH (RACINE BFS)</text>
+  <text x="480" y="230" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="13" font-weight="700">JNB-CORE-SW-01 (10.10.1.10)</text>
+  <text x="480" y="246" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">24 Ports · STP · LACP Po1/Po2/Po3 · DHCP-Relay</text>
+
+  <!-- Tier 3: L3 Aggregation & Distribution -->
+  <rect x="110" y="294" width="240" height="60" rx="6" fill="#111827" stroke="#10B981" stroke-width="1.5" />
+  <text x="230" y="316" text-anchor="middle" fill="#34D399" font-family="monospace" font-size="11" font-weight="700">L3 SWITCH DATA CENTER</text>
+  <text x="230" y="333" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="12" font-weight="600">DC-L3-AGG-01 (10.10.1.12)</text>
+  <text x="230" y="347" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">VLAN 10 / 50 · Uplinks 25 Gbps</text>
+
+  <rect x="390" y="294" width="230" height="60" rx="6" fill="#111827" stroke="#38BDF8" stroke-width="1.5" />
+  <text x="505" y="316" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="700">DISTRIBUTION SWITCH</text>
+  <text x="505" y="333" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="12" font-weight="600">JNB-DIST-SW-01 (10.10.1.20)</text>
+  <text x="505" y="347" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">Trunk VLAN 20 / 30 / 40 · Po2</text>
+
+  <rect x="660" y="294" width="210" height="60" rx="6" fill="#111827" stroke="#A78BFA" stroke-width="1.5" />
+  <text x="765" y="316" text-anchor="middle" fill="#C4B5FD" font-family="monospace" font-size="11" font-weight="700">ACCESS POINT WI-FI</text>
+  <text x="765" y="333" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="12" font-weight="600">JNB-WAP-CORP-01</text>
+  <text x="765" y="347" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">PoE 24W · 64 Clients Wi-Fi</text>
+
+  <!-- Tier 4: Endpoints & Access -->
+  <rect x="360" y="382" width="510" height="40" rx="6" fill="#0F172A" stroke="#334155" />
+  <text x="615" y="406" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">
+    Access Switch JNB-ACC-FL2-01 → Postes Windows/Ubuntu · Téléphones IP (PoE) · Imprimantes · Stations SCADA / HMI
+  </text>
+
+  <rect x="110" y="382" width="240" height="40" rx="6" fill="#0F172A" stroke="#334155" />
+  <text x="230" y="406" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">
+    Serveurs DC (Ports 10/25 Gbps)
+  </text>
+
+  <!-- Links -->
+  <line x1="410" y1="120" x2="550" y2="120" stroke="#475569" stroke-width="2" />
+  <line x1="330" y1="152" x2="420" y2="188" stroke="#10B981" stroke-width="2" />
+  <line x1="630" y1="152" x2="540" y2="188" stroke="#38BDF8" stroke-width="2" />
+  <line x1="400" y1="254" x2="230" y2="294" stroke="#10B981" stroke-width="2" />
+  <line x1="480" y1="254" x2="505" y2="294" stroke="#38BDF8" stroke-width="2" />
+  <line x1="620" y1="324" x2="660" y2="324" stroke="#A78BFA" stroke-width="2" />
+  <line x1="230" y1="354" x2="230" y2="382" stroke="#10B981" stroke-width="2" />
+  <line x1="505" y1="354" x2="505" y2="382" stroke="#38BDF8" stroke-width="2" />
+</svg>

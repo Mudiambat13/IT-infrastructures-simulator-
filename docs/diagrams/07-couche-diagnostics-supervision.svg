@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-label="Couche 6 : Diagnostics Réseau, Supervision NOC et Drills de Crise">
+  <rect width="960" height="390" fill="#0B1120" rx="10" />
+  <text x="36" y="40" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Couche 6 · Supervision NOC, Diagnostics Temps Réel &amp; Crisis Drills</text>
+  <text x="36" y="60" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">Boucle complète d'observabilité : détection d'incident, diagnostic multi-sauts, exercices guidés et export SLA</text>
+
+  <!-- Step 1 -->
+  <rect x="36" y="92" width="204" height="256" rx="8" fill="#111827" stroke="#38BDF8" stroke-width="1.5" />
+  <text x="54" y="122" fill="#38BDF8" font-family="monospace" font-size="12" font-weight="700">1. NOC &amp; TÉLÉMÉTRIE</text>
+  <text x="54" y="148" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">• Graphiques Recharts</text>
+  <text x="54" y="168" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">  (Débit, Latence, CPU/RAM)</text>
+  <text x="54" y="194" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">• Matrice 10 Entités</text>
+  <text x="54" y="214" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">• Alertes auto-corrélées</text>
+  <text x="54" y="234" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">  (Acknowledge / Resolve)</text>
+  <text x="54" y="264" fill="#94A3B8" font-family="monospace" font-size="10">NocDashboard.tsx</text>
+
+  <!-- Step 2 -->
+  <rect x="264" y="92" width="212" height="256" rx="8" fill="#111827" stroke="#10B981" stroke-width="1.5" />
+  <text x="282" y="122" fill="#34D399" font-family="monospace" font-size="12" font-weight="700">2. DIAGNOSTICS CLI</text>
+  <text x="282" y="148" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">• Ping ICMP &amp; Perte paquets</text>
+  <text x="282" y="172" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">• Traceroute saut par saut</text>
+  <text x="282" y="192" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">  (Dijkstra sur liens actifs)</text>
+  <text x="282" y="216" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">• NSLookup &amp; Probe ACL FW</text>
+  <text x="282" y="240" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">• Traçage WAN sur carte</text>
+  <text x="282" y="264" fill="#94A3B8" font-family="monospace" font-size="10">DiagnosticsView.tsx</text>
+
+  <!-- Step 3 -->
+  <rect x="500" y="92" width="212" height="256" rx="8" fill="#111827" stroke="#F59E0B" stroke-width="1.5" />
+  <text x="518" y="122" fill="#FBBF24" font-family="monospace" font-size="12" font-weight="700">3. CRISIS DRILLS</text>
+  <text x="518" y="148" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">• 4 Scénarios guidés :</text>
+  <text x="518" y="168" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">  - Coupure Dakar/Abidjan</text>
+  <text x="518" y="186" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">  - Exposition OT + BDD</text>
+  <text x="518" y="204" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">  - Panne FW HQ + DNS + TLS</text>
+  <text x="518" y="222" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">  - Ransomware + PRA Lagos</text>
+  <text x="518" y="244" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">• Validation temps réel</text>
+  <text x="518" y="264" fill="#94A3B8" font-family="monospace" font-size="10">CrisisDrillsView.tsx</text>
+
+  <!-- Step 4 -->
+  <rect x="736" y="92" width="188" height="256" rx="8" fill="#111827" stroke="#A78BFA" stroke-width="1.5" />
+  <text x="754" y="122" fill="#C4B5FD" font-family="monospace" font-size="12" font-weight="700">4. SLA &amp; EXPORT</text>
+  <text x="754" y="148" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">• Taux de disponibilité %</text>
+  <text x="754" y="168" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">  par entité africaine</text>
+  <text x="754" y="194" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">• Export Rapport SLA CSV</text>
+  <text x="754" y="218" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">• Export / Import complet</text>
+  <text x="754" y="238" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5">  du scénario en JSON</text>
+  <text x="754" y="264" fill="#94A3B8" font-family="monospace" font-size="10">siteSla · JSON/CSV</text>
+
+  <!-- Flow Arrows -->
+  <line x1="240" y1="220" x2="264" y2="220" stroke="#38BDF8" stroke-width="2" />
+  <line x1="476" y1="220" x2="500" y2="220" stroke="#10B981" stroke-width="2" />
+  <line x1="712" y1="220" x2="736" y2="220" stroke="#F59E0B" stroke-width="2" />
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="Architecture globale en couches de Mon IT Infrastructures">
+  <rect width="960" height="520" fill="#0B1120" rx="10" />
+  <text x="40" y="42" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700">Mon IT Infrastructures — Architecture Modulaire en 6 Couches</text>
+  <text x="40" y="64" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12">Simulation temps réel interconnectée avec propagation d'incidents (BFS), routage Dijkstra et télémétrie NOC</text>
+
+  <!-- Left Stack of 6 Layers -->
+  <!-- Layer 6 -->
+  <rect x="40" y="92" width="580" height="56" rx="6" fill="#111827" stroke="#38BDF8" stroke-width="1.5" />
+  <text x="60" y="116" fill="#38BDF8" font-family="monospace" font-size="12" font-weight="700">COUCHE 6 · SUPERVISION, DIAGNOSTICS &amp; CRISIS DRILLS</text>
+  <text x="60" y="135" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">NOC Dashboard · Ping / Traceroute / DNS / FW Probe · Drills Guidés · Export JSON / SLA CSV</text>
+
+  <!-- Layer 5 -->
+  <rect x="40" y="160" width="580" height="56" rx="6" fill="#111827" stroke="#F43F5E" stroke-width="1.5" />
+  <text x="60" y="184" fill="#FB7185" font-family="monospace" font-size="12" font-weight="700">COUCHE 5 · SÉCURITÉ PARE-FEU &amp; INTÉGRATION INDUSTRIELLE IT/OT</text>
+  <text x="60" y="203" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">6 Zones de Sécurité · Règles ACL / NAT · Modèle Purdue (IDMZ, SCADA, PLC, HMI Lubumbashi &amp; Mines)</text>
+
+  <!-- Layer 4 -->
+  <rect x="40" y="228" width="580" height="56" rx="6" fill="#111827" stroke="#A78BFA" stroke-width="1.5" />
+  <text x="60" y="252" fill="#C4B5FD" font-family="monospace" font-size="12" font-weight="700">COUCHE 4 · SERVICES D'ENTREPRISE &amp; HÉBERGEMENT APPLICATIF</text>
+  <text x="60" y="271" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">Active Directory (company.local, 7 OUs) · DNS / DHCP Multi-Sites · 7 Apps Web (Nginx, Apache, IIS, TLS)</text>
+
+  <!-- Layer 3 -->
+  <rect x="40" y="296" width="580" height="56" rx="6" fill="#111827" stroke="#10B981" stroke-width="1.5" />
+  <text x="60" y="320" fill="#34D399" font-family="monospace" font-size="12" font-weight="700">COUCHE 3 · DATA CENTER, STOCKAGE SAN/NAS &amp; PRA (BACKUP / DR)</text>
+  <text x="60" y="339" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">19 Serveurs (Hyperviseurs, VMs, Oracle DB, SAN/NAS/Veeam) · Réplication RPO/RTO · Bascule Lagos/Accra/Dakar</text>
+
+  <!-- Layer 2 -->
+  <rect x="40" y="364" width="580" height="56" rx="6" fill="#111827" stroke="#F59E0B" stroke-width="1.5" />
+  <text x="60" y="388" fill="#FBBF24" font-family="monospace" font-size="12" font-weight="700">COUCHE 2 · COMMUTATION L2/L3, ROUTAGE &amp; POSTES CLIENTS</text>
+  <text x="60" y="407" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">Core / Dist / Access / L2 / L3 Switches · Routeurs · WAP Wi-Fi · VLAN, STP, LACP, OSPF · 17 Postes &amp; HMI</text>
+
+  <!-- Layer 1 -->
+  <rect x="40" y="432" width="580" height="56" rx="6" fill="#111827" stroke="#0EA5E9" stroke-width="1.5" />
+  <text x="60" y="456" fill="#38BDF8" font-family="monospace" font-size="12" font-weight="700">COUCHE 1 · BACKBONE WAN PAN-AFRICAIN &amp; TUNNELS VPN (10 ENTITÉS)</text>
+  <text x="60" y="475" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="12">Johannesburg (HQ) · Lubumbashi · Kolwezi · Zouérat · Casablanca · Nairobi · Dakar · Abidjan · Lagos · Accra</text>
+
+  <!-- Right Engine Column -->
+  <rect x="655" y="92" width="265" height="396" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.5" />
+  <text x="678" y="124" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Moteur de Simulation</text>
+  <text x="678" y="144" fill="#94A3B8" font-family="monospace" font-size="11">src/engine/</text>
+
+  <rect x="675" y="164" width="225" height="86" rx="6" fill="#111827" stroke="#1E293B" />
+  <text x="690" y="186" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="700">simulationEngine.ts</text>
+  <text x="690" y="205" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">• Solveur BFS depuis JNB-CORE</text>
+  <text x="690" y="222" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">• Cascade VPN → WAN → Apps</text>
+  <text x="690" y="239" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">• SLA par entité &amp; alertes NOC</text>
+
+  <rect x="675" y="266" width="225" height="86" rx="6" fill="#111827" stroke="#1E293B" />
+  <text x="690" y="288" fill="#34D399" font-family="monospace" font-size="11" font-weight="700">diagnosticsEngine.ts</text>
+  <text x="690" y="307" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">• Chemin Dijkstra pondéré RTT</text>
+  <text x="690" y="324" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">• Ping / Traceroute multi-sauts</text>
+  <text x="690" y="341" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">• Résolution DNS &amp; ACL Probe</text>
+
+  <rect x="675" y="368" width="225" height="100" rx="6" fill="#111827" stroke="#1E293B" />
+  <text x="690" y="390" fill="#FBBF24" font-family="monospace" font-size="11" font-weight="700">Contrôles Temps Réel</text>
+  <text x="690" y="409" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">• Horloge 0.5x / 1x / 2x / 5x</text>
+  <text x="690" y="426" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">• Injection de pannes (Chaos)</text>
+  <text x="690" y="443" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">• Export / Import JSON &amp; CSV</text>
+
+  <!-- Bidirectional arrows connecting layers to engine -->
+  <line x1="620" y1="120" x2="655" y2="120" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="4 3" />
+  <line x1="620" y1="188" x2="655" y2="188" stroke="#F43F5E" stroke-width="1.5" stroke-dasharray="4 3" />
+  <line x1="620" y1="256" x2="655" y2="256" stroke="#A78BFA" stroke-width="1.5" stroke-dasharray="4 3" />
+  <line x1="620" y1="324" x2="655" y2="324" stroke="#10B981" stroke-width="1.5" stroke-dasharray="4 3" />
+  <line x1="620" y1="392" x2="655" y2="392" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="4 3" />
+  <line x1="620" y1="460" x2="655" y2="460" stroke="#0EA5E9" stroke-width="1.5" stroke-dasharray="4 3" />
+</svg>

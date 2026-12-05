@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Couche 5 : Sécurité Pare-Feu et Modèle Purdue IT/OT">
+  <rect width="960" height="440" fill="#0B1120" rx="10" />
+  <text x="36" y="40" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Couche 5 · Sécurité Pare-Feu &amp; Segmentation Industrielle IT/OT (Purdue)</text>
+  <text x="36" y="60" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="12">6 zones de sécurité avec règles ACL/NAT et isolation stricte entre Internet, réseau IT et automates industriels OT</text>
+
+  <!-- Left: 6 Firewall Zones -->
+  <rect x="36" y="88" width="420" height="316" rx="8" fill="#111827" stroke="#F43F5E" stroke-width="1.5" />
+  <text x="56" y="116" fill="#FB7185" font-family="monospace" font-size="12" font-weight="700">MATRICE PARE-FEU &amp; NAT (JNB-FW-PERIMETER-01)</text>
+
+  <rect x="56" y="132" width="180" height="48" rx="5" fill="#0F172A" stroke="#EF4444" />
+  <text x="146" y="153" text-anchor="middle" fill="#FCA5A5" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">Zone Internet</text>
+  <text x="146" y="170" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">WAN SEACOM / WACS</text>
+
+  <rect x="256" y="132" width="180" height="48" rx="5" fill="#0F172A" stroke="#F59E0B" />
+  <text x="346" y="153" text-anchor="middle" fill="#FCD34D" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">Zone DMZ (VLAN 50)</text>
+  <text x="346" y="170" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">Web Public · Mail SMTP</text>
+
+  <rect x="56" y="196" width="180" height="48" rx="5" fill="#0F172A" stroke="#38BDF8" />
+  <text x="146" y="217" text-anchor="middle" fill="#7DD3FC" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">Corporate LAN (VLAN 20)</text>
+  <text x="146" y="234" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">Postes des 10 Entités</text>
+
+  <rect x="256" y="196" width="180" height="48" rx="5" fill="#0F172A" stroke="#10B981" />
+  <text x="346" y="217" text-anchor="middle" fill="#6EE7B7" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">Server Network (VLAN 10)</text>
+  <text x="346" y="234" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">AD · ERP · Oracle · SAN</text>
+
+  <rect x="56" y="260" width="180" height="48" rx="5" fill="#0F172A" stroke="#94A3B8" />
+  <text x="146" y="281" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">Guest Network (VLAN 40)</text>
+  <text x="146" y="298" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">Isolé vers Internet seul</text>
+
+  <rect x="256" y="260" width="180" height="48" rx="5" fill="#0F172A" stroke="#A78BFA" />
+  <text x="346" y="281" text-anchor="middle" fill="#DDD6FE" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">Industrial OT (172.16/16)</text>
+  <text x="346" y="298" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="10">DENY depuis Internet (fw-4)</text>
+
+  <rect x="56" y="324" width="380" height="62" rx="6" fill="#0F172A" stroke="#334155" />
+  <text x="70" y="346" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="11.5" font-weight="600">ACL Dynamiques, NAT (SNAT/DNAT/PAT) &amp; Journaux SIEM</text>
+  <text x="70" y="366" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Si fw-4 passe à ALLOW, une alerte critique OT s'active immédiatement.</text>
+
+  <!-- Right: Purdue IT/OT Stack -->
+  <rect x="484" y="88" width="440" height="316" rx="8" fill="#111827" stroke="#A78BFA" stroke-width="1.5" />
+  <text x="504" y="116" fill="#C4B5FD" font-family="monospace" font-size="12" font-weight="700">ARCHITECTURE PURDUE IT / OT (LUBUMBASHI)</text>
+
+  <!-- Level 4 -->
+  <rect x="504" y="132" width="400" height="50" rx="5" fill="#0F172A" stroke="#38BDF8" />
+  <text x="520" y="154" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="700">NIVEAU 4 · IT ENTREPRISE &amp; BI</text>
+  <text x="520" y="171" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">DC-PHY-BI-01 &amp; ERP (Johannesburg) ← Lecture seule</text>
+
+  <!-- Level 3.5 IDMZ -->
+  <rect x="504" y="196" width="400" height="54" rx="5" fill="#0F172A" stroke="#F59E0B" />
+  <text x="520" y="218" fill="#FBBF24" font-family="monospace" font-size="11" font-weight="700">NIVEAU 3.5 · DMZ INDUSTRIELLE (LBB-OT-FW-01)</text>
+  <text x="520" y="236" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">IDMZ-HISTORIAN-01 (172.16.100.10 · OPC UA · 14 280 tags/s)</text>
+
+  <!-- Level 3/2 SCADA & HMI -->
+  <rect x="504" y="264" width="400" height="56" rx="5" fill="#0F172A" stroke="#10B981" />
+  <text x="520" y="286" fill="#34D399" font-family="monospace" font-size="11" font-weight="700">NIVEAUX 2–3 · SUPERVISION SCADA &amp; HMI</text>
+  <text x="520" y="304" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">SCADA-MASTER-01 · HMI-CONTROL-ROOM-01 · OT-ENG-WS-01</text>
+
+  <!-- Level 1 PLCs -->
+  <rect x="504" y="334" width="400" height="52" rx="5" fill="#0F172A" stroke="#F43F5E" />
+  <text x="520" y="356" fill="#FB7185" font-family="monospace" font-size="11" font-weight="700">NIVEAU 1 · AUTOMATES PLC TERRAIN</text>
+  <text x="520" y="373" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11">PLC-CRUSHER-01 (Modbus TCP) · PLC-SMELTER-01 (PROFINET)</text>
+
+  <line x1="704" y1="182" x2="704" y2="196" stroke="#FBBF24" stroke-width="2" />
+  <line x1="704" y1="250" x2="704" y2="264" stroke="#34D399" stroke-width="2" />
+  <line x1="704" y1="320" x2="704" y2="334" stroke="#FB7185" stroke-width="2" />
+</svg>
